@@ -190,7 +190,7 @@ const dinesh = {
 ### 🤝 Connect with Me
 
 <p align="center">
-  <a href="https://in.linkedin.com/in/dinesh-legha-0a14461a1">
+  <a href="https://www.linkedin.com/in/dinesh-legha-0a14461a1">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:dineshlegh23@gmail.com">
