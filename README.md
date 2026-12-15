@@ -187,6 +187,22 @@ const dinesh = {
 
 ---
 
+### 🧊 3D Contribution Calendar
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar" />
+</p>
+
+---
+
+### 📊 Detailed Metrics
+
+<p align="center">
+  <img src="./github-metrics.svg" alt="GitHub metrics dashboard" />
+</p>
+
+---
+
 ### 🤝 Connect with Me
 
 <p align="center">
