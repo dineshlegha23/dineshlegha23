@@ -171,12 +171,18 @@ const dinesh = {
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=dineshlegha23&show_icons=true&theme=dracula&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=dineshlegha23&theme=dracula&hide_border=true" alt="GitHub Streak" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=dineshlegha23&theme=dracula&hide_border=true" alt="GitHub Streak" />
+  <img width="38%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dineshlegha23&layout=compact&theme=dracula&hide_border=true&langs_count=8" alt="Top Languages" />
 </p>
 
+<h4 align="center">🐍 My Contribution Graph</h4>
+
 <p align="center">
-  <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dineshlegha23&layout=compact&theme=dracula&hide_border=true&langs_count=8" alt="Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dineshlegha23/dineshlegha23/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dineshlegha23/dineshlegha23/output/github-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/dineshlegha23/dineshlegha23/output/github-snake.svg" width="100%" />
+  </picture>
 </p>
 
 ---
