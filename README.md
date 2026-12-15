@@ -24,7 +24,7 @@
 ```typescript
 const dinesh = {
   role: "Full Stack Developer",
-  currentlyBuilding: "RefurbNetwork — a refurbished IT hardware e-commerce platform",
+  currentlyBuilding: "something cool (and probably over-engineered 👀)",
   philosophy: "Architecture → Development → Quality Engineering → Production",
 };
 ```
