@@ -171,7 +171,7 @@ const dinesh = {
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=dineshlegha23&show_icons=true&theme=dracula&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=dineshlegha23&show_icons=true&theme=dracula&hide_border=true&count_private=true" alt="GitHub Stats" />
   <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=dineshlegha23&theme=dracula&hide_border=true" alt="GitHub Streak" />
 </p>
 
@@ -179,8 +179,20 @@ const dinesh = {
   <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dineshlegha23&layout=compact&theme=dracula&hide_border=true&langs_count=8" alt="Top Languages" />
 </p>
 
+---
+
+### 🤝 Connect with Me
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dineshlegha23&theme=react-dark&bg_color=282A36&color=BD93F9&line=FF79C6&point=8BE9FD&hide_border=true&area=true" alt="Contribution Graph" />
+  <a href="https://in.linkedin.com/in/dinesh-legha-0a14461a1">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:dineshlegh23@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://github.com/dineshlegha23">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
 </p>
 
 ---
